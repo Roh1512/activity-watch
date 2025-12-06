@@ -1,0 +1,31 @@
+build
+dist
+docs
+other
+old
+target
+
+# Coverage
+*coverage*
+htmlcov
+
+# Editor/IDEs
+.idea
+*.swp
+
+# Python
+*venv*
+__pycache__
+.python-version
+
+# Misc
+.*cache
+.DS_Store
+
+.mypy_cache
+aw-watcher-window-macos
+
+*.pyc
+*.egg-info
+
+node_modules

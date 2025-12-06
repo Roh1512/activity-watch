@@ -1,0 +1,785 @@
+/* Dark Theme Style That Override Web Application Colors & Some Layouts Related To Color Theme - Mohamed Salah (https://salahineo.github.io/salahineo/) */
+
+:root {
+  color-scheme: dark;
+}
+
+a, button, span, div, select {
+  outline: none;
+}
+
+body, button, html, table {
+  color: #e9ebf0 !important;
+}
+
+body {
+  background-color: #0f131a !important;
+}
+
+hr {
+  border-color: #282c32;
+}
+
+.aw-container {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+}
+
+.aw-navbar {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+}
+
+.nav-item a.nav-link {
+  color: #e9ebf0 !important;
+}
+
+.nav-item:hover {
+  background-color: #282c32 !important;
+}
+
+.navbar-brand span {
+  color: #e9ebf0 !important;
+}
+
+.navbar-toggler-icon {
+  filter: invert(1);
+}
+
+.dropdown-menu {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+}
+
+.dropdown-menu .dropdown-item {
+  color: #e9ebf0 !important;
+}
+
+.dropdown-menu .dropdown-item:hover {
+  background-color: #282c32 !important;
+}
+
+.custom-select, .form-control, select {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+  color: #e9ebf0 !important;
+}
+
+.btn-outline-warning:hover {
+  color: #212529 !important;
+}
+
+.row.class:hover {
+  background-color: #282c32 !important;
+}
+
+.btn-outline-secondary:hover {
+  background-color: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.modal-content {
+  background-color: #1a1d24 !important;
+}
+
+.modal-content .modal-header,
+.modal-content .modal-footer {
+  border-color: #282c32 !important;
+}
+
+.vc-compact {
+  background-color: #0f131a !important;
+}
+
+.input-group-append button {
+  border-color: #282c32 !important;
+}
+
+.input-group-text {
+  border-color: #282c32 !important;
+  background-color: #0f131a !important;
+  color: #e9ebf0 !important;
+}
+
+.btn-warning {
+  color: #212529 !important;
+}
+
+[class*=table-responsive-] > .table {
+  color: #e9ebf0 !important;
+}
+
+[class*=table-responsive-] > .table * {
+  border-color: #454d55 !important;
+}
+
+[class*=table-responsive-] > .table tr:hover:not(thead tr) {
+  color: #fff !important;
+  background-color: hsla(0, 0%, 100%, .075) !important;
+}
+
+[class*=table-responsive-] > .table .btn-outline-secondary {
+  background-color: #ffc107 !important;
+  color: #212529 !important;
+}
+
+.card {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+}
+
+.custom-file-label {
+  background-color: #282c32 !important;
+  border-color: #282c32 !important;
+  color: #e9ebf0 !important;
+}
+
+.card .custom-file {
+  margin-bottom: 15px !important;
+}
+
+.card .custom-file label:after {
+  border-color: #282c32 !important;
+  background-color: #0f131a !important;
+  color: #e9ebf0 !important;
+  cursor: pointer;
+}
+
+.field {
+  background-color: #282c32 !important;
+  border-color: #282c32 !important;
+}
+
+.event-list li {
+  border-color: #282c32 !important;
+}
+
+.list-group-item {
+  background-color: #282c32 !important;
+  border-color: #282c32 !important;
+  color: #e9ebf0 !important;
+  padding-left: 15px !important;
+}
+
+.vis-panel.vis-left *,
+.vis-time-axis.vis-foreground * {
+  color: #e9ebf0 !important;
+}
+
+.vis-tooltip {
+  background-color: #282c32 !important;
+}
+
+#visualization *, svg,
+.nav.nav-tabs,
+.btn-outline-secondary {
+  border-color: #282c32 !important;
+}
+
+svg text {
+  fill: #fff !important;
+  text-shadow: #000 0.5px 0.5px 0.5px;
+}
+
+svg.appsummary g rect[style="fill: rgb(204, 204, 204);"] {
+  fill: #666666 !important;
+}
+
+svg.appsummary g rect[style="fill: rgb(184, 184, 184);"] {
+  fill: #555555 !important;
+}
+
+svg path[style="fill: rgb(255, 255, 255);"] {
+  fill: #23272d !important;
+}
+
+ul.nav li.nav-item a.nav-link.router-link-exact-active:hover {
+  background-color: #282c32 !important;
+  color: #e9ebf0 !important;
+}
+
+ul.nav li.nav-item a.nav-link:hover,
+ul.nav li.nav-item a.nav-link:hover h6 {
+  color: #e9ebf0 !important;
+}
+
+.nav .nav-item .nav-link h6 {
+  margin-bottom: 0 !important;
+  padding: 5px 0 !important;
+}
+
+div[style="background-color: rgb(238, 238, 238);"] {
+  background-color: transparent !important;
+}
+
+div[style="color: rgb(85, 85, 85); font-size: 0.9em;"] {
+  color: #e9ebf0 !important;
+}
+
+.stopwatch-entry:hover,
+.category-builder-word:hover>* {
+  background-color: #282c32 !important;
+}
+
+.category-builder-word .table td,
+.category-builder-word .table th {
+  border-color: #3d444d;
+}
+
+.bg-light {
+  background-color: #1a1d24 !important;
+}
+
+[aria-sort="none"] {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none' fill='white' opacity='.4'%3E%3Cpath d='m51 1 25 23 24 22H1l25-22zm0 100 25-23 24-22H1l25 22z'/%3E%3C/svg%3E") !important;
+}
+
+[aria-sort="ascending"] {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none' fill='white'%3E%3Cpath opacity='.8' d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath opacity='.4' d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E") !important;
+}
+
+[aria-sort="descending"] {
+  background-image: url("data:image/svg+xml;charset=utf-8,%3Csvg xmlns='http://www.w3.org/2000/svg' width='101' height='101' preserveAspectRatio='none' fill='white'%3E%3Cpath opacity='.4' d='m51 1 25 23 24 22H1l25-22z'/%3E%3Cpath opacity='.8' d='m51 101 25-23 24-22H1l25 22z'/%3E%3C/svg%3E") !important;
+}
+
+.alert-success {
+  color: hsl(135, 70%, 90%);
+  background-color: hsl(135, 60%, 30%);
+  border-color: hsl(135, 60%, 25%);
+}
+
+.alert-info {
+  color: hsl(190, 70%, 90%);
+  background-color: hsl(190, 60%, 30%);
+  border-color: hsl(190, 60%, 25%);
+}
+
+.alert-warning {
+  color: hsl(45, 70%, 90%);
+  background-color: hsl(45, 60%, 30%);
+  border-color: hsl(45, 60%, 25%);
+}
+
+.alert-danger {
+  color: hsl(355, 70%, 90%);
+  background-color: hsl(355, 60%, 30%);
+  border-color: hsl(355, 60%, 25%);
+}
+
+/* Admin Dashboard Dark Mode Styles */
+.admin-dashboard,
+.user-activity {
+  color: #e9ebf0 !important;
+}
+
+.users-section,
+.stat-card,
+.timeline-container,
+.timeline-visualization,
+.date-range-section,
+.buckets-section,
+.export-section,
+.timeline-section,
+.afk-section,
+.window-section,
+.user-info-card {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+  color: #e9ebf0 !important;
+}
+
+.dashboard-header h1,
+.users-section h2,
+.section-header h2,
+.section-header h3,
+.user-details h1,
+.date-range-section h3,
+.buckets-section h3,
+.export-section h3 {
+  color: #e9ebf0 !important;
+}
+
+.users-table {
+  color: #e9ebf0 !important;
+}
+
+.users-table th {
+  color: #e9ebf0 !important;
+  border-bottom-color: #454d55 !important;
+}
+
+.users-table th:hover {
+  background-color: #282c32 !important;
+}
+
+.users-table td {
+  color: #e9ebf0 !important;
+  border-bottom-color: #454d55 !important;
+}
+
+.users-table tr:hover {
+  background-color: #282c32 !important;
+}
+
+.expand-btn {
+  color: #e9ebf0 !important;
+}
+
+.expand-btn:hover {
+  color: #fff !important;
+}
+
+.btn-outline {
+  background-color: transparent !important;
+  border-color: #454d55 !important;
+  color: #e9ebf0 !important;
+}
+
+.btn-outline:hover {
+  background-color: #282c32 !important;
+  color: #fff !important;
+}
+
+.expanded-row,
+.expanded-content,
+.timeline-controls {
+  background-color: #282c32 !important;
+}
+
+.stat-value,
+.stat-label,
+.welcome-text,
+.date-range-controls label,
+.quick-filters label,
+.input-group label,
+.control-group label,
+.activity-table th {
+  color: #e9ebf0 !important;
+}
+
+.form-control {
+  background-color: #1a1d24 !important;
+  border-color: #282c32 !important;
+  color: #e9ebf0 !important;
+}
+
+.form-control::placeholder {
+  color: #888 !important;
+}
+
+.loading-state,
+.error-state,
+.no-results,
+.no-data {
+  color: #e9ebf0 !important;
+}
+
+.loading-events,
+.error-events {
+  color: #e9ebf0 !important;
+}
+
+.error-events {
+  color: #ff6b6b !important;
+}
+
+/* Timeline Visualization Dark Mode */
+.timeline-visualization,
+.timeline-container {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-timeline),
+.timeline-container :deep(.vis-timeline) {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.timeline-visualization :deep(.vis-label),
+.timeline-container :deep(.vis-label) {
+  color: #e9ebf0 !important;
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-group),
+.timeline-container :deep(.vis-group) {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-text),
+.timeline-container :deep(.vis-text) {
+  color: #e9ebf0 !important;
+  fill: #e9ebf0 !important;
+}
+
+.timeline-visualization :deep(.vis-time-axis .vis-text),
+.timeline-container :deep(.vis-time-axis .vis-text) {
+  color: #e9ebf0 !important;
+  fill: #e9ebf0 !important;
+}
+
+.timeline-visualization :deep(.vis-time-axis .vis-text.vis-major),
+.timeline-container :deep(.vis-time-axis .vis-text.vis-major) {
+  color: #fff !important;
+  fill: #fff !important;
+}
+
+.timeline-visualization :deep(.vis-panel.vis-left),
+.timeline-container :deep(.vis-panel.vis-left) {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.timeline-visualization :deep(.vis-panel.vis-center),
+.timeline-container :deep(.vis-panel.vis-center) {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-panel.vis-right),
+.timeline-container :deep(.vis-panel.vis-right) {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-item-content),
+.timeline-container :deep(.vis-item-content) {
+  color: #e9ebf0 !important;
+}
+
+.user-email,
+.meta-item,
+.bucket-name,
+.app-name,
+.app-duration,
+.btn-back,
+.duration,
+.afk-time,
+.afk-duration,
+.app-percentage,
+.event-title,
+.event-meta,
+.btn-toggle,
+.export-section p {
+  color: #e9ebf0 !important;
+}
+
+.no-timeline-data {
+  color: #888 !important;
+}
+
+/* Additional UserActivity Dark Mode Styles */
+.page-header {
+  color: #e9ebf0 !important;
+}
+
+.btn-back {
+  border-color: #454d55 !important;
+  color: #e9ebf0 !important;
+}
+
+.btn-back:hover {
+  background-color: #282c32 !important;
+}
+
+.afk-event-item,
+.window-event-item,
+.app-item,
+.bucket-item {
+  background-color: #282c32 !important;
+  border-color: #454d55 !important;
+}
+
+.afk-event-item:hover,
+.window-event-item:hover,
+.app-item:hover,
+.bucket-item:hover {
+  background-color: #323640 !important;
+}
+
+.afk-status-text {
+  color: #e9ebf0 !important;
+}
+
+/* Timeline vis-panel backgrounds */
+.timeline-visualization :deep(.vis-panel.vis-background),
+.timeline-container :deep(.vis-panel.vis-background) {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization :deep(.vis-panel),
+.timeline-container :deep(.vis-panel) {
+  background-color: #1a1d24 !important;
+}
+
+/* Additional vis-timeline elements for dark mode */
+.vis-inner,
+.timeline-visualization .vis-inner,
+.timeline-container .vis-inner {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.vis-timeline,
+.timeline-visualization .vis-timeline,
+.timeline-container .vis-timeline {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.vis-timeline.vis-bottom,
+.vis-timeline.vis-ltr,
+.timeline-visualization .vis-timeline.vis-bottom,
+.timeline-visualization .vis-timeline.vis-ltr,
+.timeline-container .vis-timeline.vis-bottom,
+.timeline-container .vis-timeline.vis-ltr {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+/* Ensure all vis-timeline nested elements have dark backgrounds */
+.vis-timeline *,
+.timeline-visualization .vis-timeline *,
+.timeline-container .vis-timeline * {
+  color: #e9ebf0 !important;
+}
+
+/* Specific styling for vis-item elements */
+.timeline-visualization .vis-item,
+.timeline-container .vis-item {
+  color: #e9ebf0 !important;
+}
+
+.timeline-visualization .vis-item.vis-selected,
+.timeline-container .vis-item.vis-selected {
+  background-color: #282c32 !important;
+  border-color: #454d55 !important;
+}
+
+/* Vis-time-axis styling */
+.timeline-visualization .vis-time-axis,
+.timeline-container .vis-time-axis {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.timeline-visualization .vis-time-axis.vis-foreground,
+.timeline-container .vis-time-axis.vis-foreground {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+.timeline-visualization .vis-time-axis.vis-background,
+.timeline-container .vis-time-axis.vis-background {
+  background-color: #1a1d24 !important;
+}
+
+/* Vis-grid styling */
+.timeline-visualization .vis-grid,
+.timeline-container .vis-grid {
+  background-color: #1a1d24 !important;
+}
+
+.timeline-visualization .vis-grid .vis-grid-background,
+.timeline-container .vis-grid .vis-grid-background {
+  fill: #1a1d24 !important;
+}
+
+.timeline-visualization .vis-grid .vis-grid-line,
+.timeline-container .vis-grid .vis-grid-line {
+  stroke: #454d55 !important;
+}
+
+/* Ensure timeline container text is readable */
+.timeline-container,
+.timeline-visualization {
+  color: #e9ebf0 !important;
+}
+
+.timeline-container *,
+.timeline-visualization * {
+  color: inherit;
+}
+
+/* Override any white backgrounds in timeline elements */
+.timeline-visualization [style*="background-color: white"],
+.timeline-visualization [style*="background-color: rgb(255"],
+.timeline-visualization [style*="background-color: #fff"],
+.timeline-container [style*="background-color: white"],
+.timeline-container [style*="background-color: rgb(255"],
+.timeline-container [style*="background-color: #fff"] {
+  background-color: #1a1d24 !important;
+}
+
+/* Override light gray text colors */
+.timeline-visualization [style*="color: #333"],
+.timeline-visualization [style*="color: rgb(51"],
+.timeline-container [style*="color: #333"],
+.timeline-container [style*="color: rgb(51"] {
+  color: #e9ebf0 !important;
+}
+
+/* Additional comprehensive vis-timeline dark mode fixes */
+.vis-inner *,
+.timeline-visualization .vis-inner *,
+.timeline-container .vis-inner * {
+  color: #e9ebf0 !important;
+}
+
+/* Ensure vis-timeline content area has dark background */
+.vis-timeline .vis-content,
+.timeline-visualization .vis-timeline .vis-content,
+.timeline-container .vis-timeline .vis-content {
+  background-color: #1a1d24 !important;
+}
+
+/* Fix any remaining white or light backgrounds */
+.vis-timeline .vis-foreground,
+.timeline-visualization .vis-timeline .vis-foreground,
+.timeline-container .vis-timeline .vis-foreground {
+  background-color: #1a1d24 !important;
+}
+
+/* Ensure all text in timeline is readable */
+.vis-timeline,
+.vis-timeline div,
+.vis-timeline span,
+.timeline-visualization .vis-timeline,
+.timeline-visualization .vis-timeline div,
+.timeline-visualization .vis-timeline span,
+.timeline-container .vis-timeline,
+.timeline-container .vis-timeline div,
+.timeline-container .vis-timeline span {
+  color: #e9ebf0 !important;
+}
+
+/* Fix vis-label elements - especially vis-group-level-0 */
+.vis-label,
+.vis-label.vis-group-level-0,
+.vis-label[class*="vis-group-level"],
+.timeline-visualization .vis-label,
+.timeline-visualization .vis-label.vis-group-level-0,
+.timeline-visualization .vis-label[class*="vis-group-level"],
+.timeline-container .vis-label,
+.timeline-container .vis-label.vis-group-level-0,
+.timeline-container .vis-label[class*="vis-group-level"] {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+  border-color: #282c32 !important;
+}
+
+/* Fix vis-panel.vis-left specifically */
+.vis-panel.vis-left,
+.timeline-visualization .vis-panel.vis-left,
+.timeline-container .vis-panel.vis-left {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+/* Ensure all vis-panel variants have dark backgrounds */
+.vis-panel,
+.vis-panel.vis-left,
+.vis-panel.vis-center,
+.vis-panel.vis-right,
+.timeline-visualization .vis-panel,
+.timeline-visualization .vis-panel.vis-left,
+.timeline-visualization .vis-panel.vis-center,
+.timeline-visualization .vis-panel.vis-right,
+.timeline-container .vis-panel,
+.timeline-container .vis-panel.vis-left,
+.timeline-container .vis-panel.vis-center,
+.timeline-container .vis-panel.vis-right {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+/* Fix any white backgrounds in vis-label and vis-panel elements via inline styles */
+.vis-label[style*="background"],
+.vis-panel[style*="background"],
+.timeline-visualization .vis-label[style*="background"],
+.timeline-visualization .vis-panel[style*="background"],
+.timeline-container .vis-label[style*="background"],
+.timeline-container .vis-panel[style*="background"] {
+  background-color: #1a1d24 !important;
+}
+
+/* Force dark backgrounds on all vis elements that might have default white */
+.vis-label,
+.vis-panel,
+.vis-group,
+.vis-item:not(.timeline-item-afk):not(.timeline-item-not-afk):not(.timeline-item-window),
+.vis-timeline .vis-label,
+.vis-timeline .vis-panel,
+.vis-timeline .vis-group,
+.vis-timeline .vis-item:not(.timeline-item-afk):not(.timeline-item-not-afk):not(.timeline-item-window) {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
+
+/* Override for timeline activity items - must come after general vis-item rule */
+/* AFK status: gray background with dark gray/nearly black text */
+.timeline-visualization .vis-item.timeline-item-afk,
+.timeline-container .vis-item.timeline-item-afk,
+.vis-timeline .vis-item.timeline-item-afk,
+div#visualization .vis-item.timeline-item-afk,
+.timeline-visualization .vis-item[style*="background-color: #808080"],
+.timeline-container .vis-item[style*="background-color: #808080"],
+.vis-timeline .vis-item[style*="background-color: #808080"] {
+  background-color: #808080 !important;
+  border-color: #666666 !important;
+}
+
+.timeline-visualization .vis-item.timeline-item-afk .vis-item-content,
+.timeline-container .vis-item.timeline-item-afk .vis-item-content,
+.vis-timeline .vis-item.timeline-item-afk .vis-item-content,
+div#visualization .vis-item.timeline-item-afk .vis-item-content,
+.timeline-visualization .vis-item[style*="background-color: #808080"] .vis-item-content,
+.timeline-container .vis-item[style*="background-color: #808080"] .vis-item-content,
+.vis-timeline .vis-item[style*="background-color: #808080"] .vis-item-content {
+  color: #1a1a1a !important;
+}
+
+/* Not AFK status: green background with white text */
+.timeline-visualization .vis-item.timeline-item-not-afk,
+.timeline-container .vis-item.timeline-item-not-afk,
+.vis-timeline .vis-item.timeline-item-not-afk,
+div#visualization .vis-item.timeline-item-not-afk,
+.timeline-visualization .vis-item[style*="background-color: #28a745"],
+.timeline-container .vis-item[style*="background-color: #28a745"],
+.vis-timeline .vis-item[style*="background-color: #28a745"] {
+  background-color: #28a745 !important;
+  border-color: #1e7e34 !important;
+}
+
+.timeline-visualization .vis-item.timeline-item-not-afk .vis-item-content,
+.timeline-container .vis-item.timeline-item-not-afk .vis-item-content,
+.vis-timeline .vis-item.timeline-item-not-afk .vis-item-content,
+div#visualization .vis-item.timeline-item-not-afk .vis-item-content,
+.timeline-visualization .vis-item[style*="background-color: #28a745"] .vis-item-content,
+.timeline-container .vis-item[style*="background-color: #28a745"] .vis-item-content,
+.vis-timeline .vis-item[style*="background-color: #28a745"] .vis-item-content {
+  color: #ffffff !important;
+}
+
+/* Window activity: green background with white text */
+.timeline-visualization .vis-item.timeline-item-window,
+.timeline-container .vis-item.timeline-item-window,
+.vis-timeline .vis-item.timeline-item-window,
+div#visualization .vis-item.timeline-item-window {
+  background-color: #28a745 !important;
+  border-color: #1e7e34 !important;
+}
+
+.timeline-visualization .vis-item.timeline-item-window .vis-item-content,
+.timeline-container .vis-item.timeline-item-window .vis-item-content,
+.vis-timeline .vis-item.timeline-item-window .vis-item-content,
+div#visualization .vis-item.timeline-item-window .vis-item-content {
+  color: #ffffff !important;
+}
+
+/* Specific override for elements with height styles (like the user's example) */
+.vis-label[style*="height"],
+.vis-panel[style*="height"],
+.vis-label.vis-group-level-0[style*="height"],
+.vis-panel.vis-left[style*="height"] {
+  background-color: #1a1d24 !important;
+  color: #e9ebf0 !important;
+}
